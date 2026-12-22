@@ -12,6 +12,16 @@ Design references supplied by the user:
 - https://yifuyuan.github.io/ — restrained academic layout, clear project hierarchy and whitespace.
 - User-supplied mermaid-diagram.png — original light-blue rounded process boxes with gray connectors. New diagrams use this visual grammar and original project labels.
 
-All text and diagram assets here are original; no reference-site biographies, results, photos, video or code were copied. The actual project videos will be supplied later. The first three projects have honest pending-demo areas; LingBot and SIM-VLA-RUA media regions are deliberately blank. Technical descriptions are available without JavaScript.
+All text and diagram assets here are original; no reference-site biographies, results, photos, video or code were copied. The actual project videos will be supplied later. The first three projects have honest pending-demo areas; LingBot and SIM-VLA-RUA media regions explicitly show 未完待续 / To be continued. Technical descriptions are available without JavaScript.
 
 The segmented QSpi policy and RGB guided RTC remain separate deployment routes. Independent LingBot-Depth-v0.5 input/supervision and executable simulation migration/RUA remain future experiments.
+
+## Bilingual résumé alignment
+
+The user supplied a private résumé on 2026-12-22 as the project-content source. Public content uses its R1Arm control, IL/VLA, target-perception and geometry-teacher descriptions, expanded with the prepared source-project documentation. The résumé itself, phone number, education and employer details are not included. Public identity remains Niu Tao and the previously approved email only.
+
+Display names are MotionBridge, PolicyFoundry, QSπ, GeoBridge and SimFoundry. These are portfolio presentation labels; existing repository names and URLs are retained. IL and VLA define the policy-learning scope; ACT, Diffusion Policy and the π family are examples, not an exhaustive or uniformly validated model list. Generic upstream algorithms are not claimed as original contributions.
+
+The résumé reports 24.24 ms P95 from host receipt of XR data to completion of motor-command transmission, 2.30° RMS of per-joint absolute command/feedback tracking error, and 9.4% lower policy-target jerk RMS in a matched-observation offline RTC comparison. These are user-supplied experimental results, not independently reproduced in this publication task. The website states their measurement scope and makes no task-success inference.
+
+Chinese and English are shown together in static HTML and Markdown; no language toggle or JavaScript is needed. The technical routes are also bilingual. Independent refined-depth policy input/supervision, complete simulator migration and RUA remain further experiments.

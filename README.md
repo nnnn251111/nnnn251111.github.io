@@ -1,6 +1,8 @@
 # nnnn251111.github.io
 
-A static robotics portfolio for teleoperation, robot learning and manipulation in real and simulated environments. Main pages are readable without JavaScript. A small script only loads optional video configuration. No package manager, framework, analytics, external fonts or build process is required.
+中英文对照的机器人项目主页，展示遥操作、IL／VLA、感知增强与仿真工作。
+
+A bilingual static robotics portfolio for teleoperation, robot learning and manipulation in real and simulated environments. Main pages are readable without JavaScript. A small script only loads optional video configuration. No package manager, framework, analytics, external fonts or build process is required.
 
 ## Preview
 
@@ -22,7 +24,7 @@ Open http://127.0.0.1:8768/ . Use an HTTP server for the optional media configur
 
 Publication commands for Profile and GitHub Pages are in [`docs/PUBLISH.md`](docs/PUBLISH.md). This repository should be named **nnnn251111.github.io**, with Pages serving the root of main. `.nojekyll` prevents unnecessary Jekyll processing.
 
-The public identity is currently the GitHub username. Update confirmed name/contact information in the header, intro, metadata and Profile README together. Video assets are not bundled. New speculative results must stay in the Further experiments sections.
+The confirmed public identity is Niu Tao with email 18896938258@163.com. Other personal details remain omitted. Keep Chinese and English content, header, intro, metadata and Profile README in sync. Video assets are not bundled. New speculative results must stay in the Further experiments sections.
 
 ## Checks
 

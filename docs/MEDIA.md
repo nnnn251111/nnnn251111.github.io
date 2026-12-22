@@ -1,16 +1,16 @@
 # Adding project videos
 
-Edit `assets/media.json`; the same entry updates both the homepage and its project page. No HTML change or build is required. Empty `src` entries generate no player/request. LingBot and simulation remain blank until a source is provided.
+Edit `assets/media.json`; the same entry updates both the homepage and its project page. No HTML change or build is required. Empty `src` entries generate no player/request. GeoBridge/LingBot and SimFoundry/SIM-VLA-RUA show 未完待续 / To be continued until a source is provided.
 
 Project keys:
 
 | Key | Project | Planned media |
 | --- | --- | --- |
-| teleoperation | R1Arm | Single/dual-arm teleoperation and data capture |
-| policy-learning | ACT & pi0.5 | Pick-place, towels, visually confusing objects |
-| qspi | QSpi | Target selection/tracking and robot execution; distinguish offline visualizations |
-| lingbot | LingBot | Leave blank for now |
-| simulation | SIM-VLA-RUA | Leave blank for now |
+| teleoperation | MotionBridge / R1Arm | Single/dual-arm teleoperation and data capture |
+| policy-learning | PolicyFoundry (IL / VLA) | Pick-place, towels, visually confusing objects |
+| qspi | QSπ | Target selection/tracking and robot execution; distinguish offline visualizations |
+| lingbot | GeoBridge / LingBot | To be continued |
+| simulation | SimFoundry / SIM-VLA-RUA | To be continued |
 
 Example, once the actual files exist:
 

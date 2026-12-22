@@ -1,21 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="190" viewBox="0 0 1340 190" role="img" aria-labelledby="title desc">
-<title id="title">R1Arm IL and VLA Policy Training &amp; Deployment — technical route</title>
-<desc id="desc">Preserve physical semantics end to end: camera roles, joint order, gripper units, transforms and time alignment.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9aa4ae" stroke-width="1.3"/></marker></defs>
-<rect width="1340" height="190" fill="white"/>
-<rect x="20" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="165.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">R1Arm demonstrations</text>
-<text x="165.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Measured state + final action</text>
-<rect x="355" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="500.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">Convert + validate</text>
-<text x="500.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Joint order / cameras / units</text>
-<rect x="690" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="835.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">ACT or π0.5</text>
-<text x="835.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Train + normalization</text>
-<rect x="1025" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="1170.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">Robot deployment</text>
-<text x="1170.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Absolute targets + diagnostics</text>
-<path d="M310 88 H351" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M345 84 L351 88 L345 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
-<path d="M645 88 H686" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M680 84 L686 88 L680 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
-<path d="M980 88 H1021" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M1015 84 L1021 88 L1015 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
+<title id="title">policy-learning 中英文技术路线 / Bilingual technical route</title>
+<desc id="desc">Blue rounded boxes show project stages. Dashed boxes indicate further experiments.</desc>
+<rect width="1680" height="430" fill="white"/>
+<rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="170.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">R1Arm 示范数据</text>
+<text x="170.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">R1Arm demonstrations</text>
+<text x="170.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">单臂／双臂与相机角色</text>
+<text x="170.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Single / dual arm &amp; cameras</text>
+<path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="505.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">数据与动作适配</text>
+<text x="505.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Data &amp; action adaptation</text>
+<text x="505.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">单位、变换与归一化</text>
+<text x="505.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Units, transforms &amp; norms</text>
+<path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="840.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">IL／VLA 训练微调</text>
+<text x="840.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">IL / VLA fine-tuning</text>
+<text x="840.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">ACT、DP、π 系列等</text>
+<text x="840.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">ACT, DP, π family &amp; more</text>
+<path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="1175.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">观测与动作块对齐</text>
+<text x="1175.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Observation / chunk timing</text>
+<text x="1175.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">异步推理与 RTC 对照</text>
+<text x="1175.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Async inference / RTC</text>
+<path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="1510.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">真机执行与诊断</text>
+<text x="1510.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Execution &amp; diagnostics</text>
+<text x="1510.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">策略目标、指令与反馈</text>
+<text x="1510.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Predictions, targets &amp; state</text>
+<text x="840" y="310" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">RTC 对照：同观测离线策略目标 jerk RMS 降低 9.4%；不等同于真机反馈或任务成功率。</text>
+<text x="840" y="346" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">RTC comparison: policy-target jerk RMS reduced 9.4% offline with matched observations; not physical task success.</text>
 </svg>

@@ -1,21 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="190" viewBox="0 0 1340 190" role="img" aria-labelledby="title desc">
-<title id="title">LingBot Geometry-Aware Manipulation — technical route</title>
-<desc id="desc">Keep the original training teacher distinct from independent depth refinement; measure policy benefit before claiming it.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9aa4ae" stroke-width="1.3"/></marker></defs>
-<rect width="1340" height="190" fill="white"/>
-<rect x="20" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="165.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">Audited demonstrations</text>
-<text x="165.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Measured state + motor targets</text>
-<rect x="355" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="500.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">LingBot-VLA + LoRA</text>
-<text x="500.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Existing depth / video teachers</text>
-<rect x="690" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="835.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">Training preparation</text>
-<text x="835.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">FSDP + short-run checks</text>
-<rect x="1025" y="42" width="290" height="90" rx="22" fill="#e5f2ff" stroke="#d6e0e9" stroke-width="1.5"/>
-<text x="1170.0" y="80" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" fill="#2385df">Future depth study</text>
-<text x="1170.0" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">v0.5 inputs or supervision</text>
-<path d="M310 88 H351" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M345 84 L351 88 L345 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
-<path d="M645 88 H686" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M680 84 L686 88 L680 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
-<path d="M980 88 H1021" fill="none" stroke="#a3a8ae" stroke-width="1.5"/><path d="M1015 84 L1021 88 L1015 92" fill="none" stroke="#a3a8ae" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
+<title id="title">lingbot 中英文技术路线 / Bilingual technical route</title>
+<desc id="desc">Blue rounded boxes show project stages. Dashed boxes indicate further experiments.</desc>
+<rect width="1680" height="430" fill="white"/>
+<rect x="20.0" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="281.6666666666667" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">示范与槽位适配</text>
+<text x="281.6666666666667" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Data / embodiment mapping</text>
+<text x="281.6666666666667" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">R1Arm 与相机角色</text>
+<text x="281.6666666666667" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">R1Arm &amp; camera roles</text>
+<path d="M543.3333333333334 95 H572.3333333333334 M566.3333333333334 91 L572.3333333333334 95 L566.3333333333334 99" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="578.3333333333334" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="840.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">既有冻结教师</text>
+<text x="840.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Existing frozen teachers</text>
+<text x="840.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">几何／视频教师</text>
+<text x="840.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Geometry / video teachers</text>
+<path d="M1101.6666666666667 95 H1130.6666666666667 M1124.6666666666667 91 L1130.6666666666667 95 L1124.6666666666667 99" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="1136.6666666666667" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="1398.3333333333335" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">LoRA／FSDP 训练</text>
+<text x="1398.3333333333335" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">LoRA / FSDP training</text>
+<text x="1398.3333333333335" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">损失、学习率与重载检查</text>
+<text x="1398.3333333333335" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Loss, LR &amp; reload checks</text>
+<rect x="20.0" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="281.6666666666667" y="263" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">独立深度先验</text>
+<text x="281.6666666666667" y="291" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Independent depth prior</text>
+<text x="281.6666666666667" y="326" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">冻结 MoGe-2</text>
+<text x="281.6666666666667" y="351" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Frozen MoGe-2</text>
+<path d="M543.3333333333334 300 H572.3333333333334 M566.3333333333334 296 L572.3333333333334 300 L566.3333333333334 304" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="578.3333333333334" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
+<text x="840.0" y="263" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">深度估计与细化</text>
+<text x="840.0" y="291" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Depth refinement</text>
+<text x="840.0" y="326" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">LingBot-Depth-v0.5</text>
+<text x="840.0" y="351" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Analysis workflow</text>
+<path d="M1101.6666666666667 300 H1130.6666666666667 M1124.6666666666667 296 L1130.6666666666667 300 L1124.6666666666667 304" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
+<rect x="1136.6666666666667" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1398.3333333333335" y="263" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">后续策略输入／监督</text>
+<text x="1398.3333333333335" y="291" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Future policy input / loss</text>
+<text x="1398.3333333333335" y="326" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">进一步尝试，尚未接入</text>
+<text x="1398.3333333333335" y="351" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Further study, not integrated</text>
+<text x="840" y="208" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" fill="#63727e">独立分析路线，不替换原有教师 / Independent analysis; original training teachers retained</text>
 </svg>

@@ -24,7 +24,7 @@ class PortfolioTest(unittest.TestCase):
             page=Page(path.read_text()); ids=[a['id'] for t,a in page.tags if 'id' in a]
             self.assertEqual(len(ids),len(set(ids)),path)
             self.assertEqual(sum(t=='h1' for t,a in page.tags),1,path)
-            self.assertTrue(any(t=='html' and a.get('lang')=='en' for t,a in page.tags))
+            self.assertTrue(any(t=='html' and a.get('lang')=='zh-CN' for t,a in page.tags))
             for tag,attrs in page.tags:
                 if tag=='img':
                     self.assertTrue(attrs.get('alt'),path)
@@ -49,6 +49,8 @@ class PortfolioTest(unittest.TestCase):
                 if 'data-media' in attrs:
                     key=attrs['data-media'];self.assertIn(key,KEYS)
                     self.assertEqual(attrs['data-state'],'reserved' if key in {'lingbot','simulation'} else 'pending')
+                    if key in {'lingbot','simulation'}:
+                        self.assertRegex(path.read_text(), r'data-media="'+key+r'"[^>]*>.*?未完待续.*?To be continued')
     def test_editable_diagrams_and_profile_assets(self):
         for key in KEYS|{'overview'}:
             svg=ROOT/f'assets/diagrams/{key}.svg';tree=ET.parse(svg)
@@ -58,6 +60,32 @@ class PortfolioTest(unittest.TestCase):
         if profile.exists():
             for link in re.findall(r'!\[[^\]]*\]\(([^)]+)\)',(profile/'README.md').read_text()):
                 self.assertTrue((profile/link).is_file(),link)
+    def test_bilingual_resume_scope(self):
+        pages=[ROOT/'index.html', *(ROOT/'projects').glob('*.html')]
+        for path in pages:
+            text=path.read_text()
+            self.assertIn('lang="zh-CN" class="zh"', text)
+            self.assertIn('lang="en" class="en"', text)
+            self.assertNotIn('ACT &amp; π0.5: demonstrations', text)
+        policy=(ROOT/'projects/policy-learning.html').read_text()
+        for term in ['IL/VLA','Diffusion Policy','π family','9.4%','matched-observation offline']:
+            self.assertIn(term, policy)
+        tele=(ROOT/'projects/teleoperation.html').read_text()
+        for term in ['24.24 ms','2.30°','Placo QP IK','DLS fallback','MIT']:
+            self.assertIn(term, tele)
+        for key in KEYS | {'overview'}:
+            text=(ROOT/f'assets/diagrams/{key}.svg').read_text()
+            self.assertRegex(text, '[\u4e00-\u9fff]')
+        profile=ROOT.parent/'nnnn251111/README.md'
+        if profile.exists():
+            text=profile.read_text()
+            for term in ['MotionBridge','PolicyFoundry','QSπ','GeoBridge','SimFoundry','未完待续 / To be continued','9.4%','24.24 ms']:
+                self.assertIn(term,text)
+        for path in pages:
+            text=path.read_text()
+            for private_detail in ['同济大学','苏州大学','18896938258 |','2025.09','GPA','宇树科技']:
+                self.assertNotIn(private_detail,text)
+
     def test_no_fake_identity_or_analytics(self):
         html='\n'.join(p.read_text() for p in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')])
         for name in ['Yifu Yuan','Yanjie Ze','Kishan Grewal','Yihao Liu','gtag(','google-analytics']:
