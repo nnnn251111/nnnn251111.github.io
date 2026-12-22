@@ -43,7 +43,12 @@ class PortfolioTest(unittest.TestCase):
     def test_honest_media_slots(self):
         config=json.loads((ROOT/'assets/media.json').read_text())
         self.assertEqual(set(config),KEYS)
-        self.assertTrue(all(entry['src']=='' for entry in config.values()))
+        for entry in config.values():
+            self.assertIsInstance(entry['src'],str)
+            if not entry['src']:continue
+            url=urlsplit(entry['src'])
+            if url.scheme:self.assertEqual(url.scheme,'https')
+            else:self.assertTrue((ROOT/unquote(url.path)).is_file(),entry['src'])
         for path in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')]:
             for tag,attrs in Page(path.read_text()).tags:
                 if 'data-media' in attrs:
