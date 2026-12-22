@@ -98,7 +98,6 @@ python3 -m http.server 8768 --bind 127.0.0.1
 开始新一轮编辑之前，先在对应仓库执行 `git status`；工作区干净时可运行 `git pull --ff-only` 获取线上更新。不要在已有未保存修改时盲目覆盖或 reset。
 
 修改完成后，在终端 B 检查网站：
-
 ```bash
 cd /home/karthus_chen/nt/GIT/nnnn251111.github.io
 python3 check_site.py
