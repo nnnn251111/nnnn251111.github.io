@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
-<title id="title">teleoperation 中英文技术路线 / Bilingual technical route</title>
-<desc id="desc">Blue rounded boxes show project stages. Dashed boxes indicate further experiments.</desc>
-<rect width="1680" height="430" fill="white"/>
-<rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="170.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">PICO／XR 输入</text>
-<text x="170.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">PICO / XR input</text>
-<text x="170.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">相对运动与参考锚点</text>
-<text x="170.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Relative motion &amp; anchoring</text>
-<path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="505.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">机器人坐标映射</text>
-<text x="505.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Robot-frame mapping</text>
-<text x="505.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">Placo QP IK／DLS 回退</text>
-<text x="505.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Placo QP IK / DLS fallback</text>
-<path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="840.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">中层轨迹整形</text>
-<text x="840.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Trajectory shaping</text>
-<text x="840.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">反馈、阻尼与速度约束</text>
-<text x="840.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Feedback, damping &amp; limits</text>
-<path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="1175.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">底层电机控制</text>
-<text x="1175.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Motor control</text>
-<text x="1175.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">MIT、重力前馈与保护</text>
-<text x="1175.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">MIT, gravity feedforward</text>
-<path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="1510.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">同步示范与回放</text>
-<text x="1510.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Demonstrations &amp; replay</text>
-<text x="1510.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">MCAP、RGB、action/state</text>
-<text x="1510.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">30 Hz data / 90 Hz control</text>
-<text x="840" y="310" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">已记录实验：主机接收 XR 至电机指令发送 P95 24.24 ms；单关节绝对跟踪误差 RMS 2.30°。</text>
-<text x="840" y="346" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">Recorded results: XR host receipt → motor-command transmission P95 24.24 ms; per-joint absolute tracking error RMS 2.30°.</text>
+  <title id="title">teleoperation 中英文技术路线 / Bilingual technical route</title>
+  <desc id="desc">Technical route</desc>
+  <rect width="1680" height="430" fill="white" />
+  <rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="170.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">PICO／XR 输入</text>
+  <text x="170.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">PICO / XR input</text>
+  <text x="170.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">相对运动与参考锚点</text>
+  <text x="170.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Relative motion &amp; anchoring</text>
+  <path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="505.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">机器人坐标映射</text>
+  <text x="505.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Robot-frame mapping</text>
+  <text x="505.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">Placo QP IK／DLS 回退</text>
+  <text x="505.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Placo QP IK / DLS fallback</text>
+  <path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">中层轨迹整形</text>
+  <text x="840.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Trajectory shaping</text>
+  <text x="840.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">反馈、阻尼与速度约束</text>
+  <text x="840.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Feedback, damping &amp; limits</text>
+  <path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1175.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">底层电机控制</text>
+  <text x="1175.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Motor control</text>
+  <text x="1175.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">MIT、重力前馈与保护</text>
+  <text x="1175.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">MIT, gravity feedforward</text>
+  <path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1510.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">同步示范与回放</text>
+  <text x="1510.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Demonstrations &amp; replay</text>
+  <text x="1510.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">MCAP、RGB、action/state</text>
+  <text x="1510.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">30 Hz data / 90 Hz control</text>
+  <text x="840" y="310" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83" data-lang="zh-CN">已记录实验：主机接收 XR 至电机指令发送 P95 24.24 ms；单关节绝对跟踪误差 RMS 2.30°。</text>
+  <text x="840" y="346" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83" data-lang="en">Recorded results: XR host receipt → motor-command transmission P95 24.24 ms; per-joint absolute tracking error RMS 2.30°.</text>
 </svg>

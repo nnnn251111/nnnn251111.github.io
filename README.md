@@ -1,8 +1,10 @@
 # nnnn251111.github.io
 
-中英文对照的机器人项目主页，展示遥操作、IL／VLA、感知增强与仿真工作。
+支持中文／English 切换的机器人项目主页，展示遥操作、IL／VLA、感知增强与仿真工作。
 
-A bilingual static robotics portfolio for teleoperation, robot learning and manipulation in real and simulated environments. Main pages are readable without JavaScript. A small script only loads optional video configuration. No package manager, framework, analytics, external fonts or build process is required.
+A language-switchable static robotics portfolio for teleoperation, robot learning and manipulation in real and simulated environments. Default Chinese content remains readable without JavaScript. Small scripts switch the visible language and load optional videos. No package manager, framework, analytics, external fonts or build process is required.
+
+中文维护教程见 [源码修改、预览与上传](docs/EDITING_GUIDE_ZH.md)。
 
 ## Preview
 
@@ -30,6 +32,7 @@ The confirmed public identity is Niu Tao with email 18896938258@163.com. Other p
 
 ```bash
 python check_site.py
+node tests_language.cjs
 node tests_media.cjs
 ```
 

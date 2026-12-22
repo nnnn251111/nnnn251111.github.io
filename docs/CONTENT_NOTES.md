@@ -24,4 +24,6 @@ Display names are MotionBridge, PolicyFoundry, QSπ, GeoBridge and SimFoundry. T
 
 The résumé reports 24.24 ms P95 from host receipt of XR data to completion of motor-command transmission, 2.30° RMS of per-joint absolute command/feedback tracking error, and 9.4% lower policy-target jerk RMS in a matched-observation offline RTC comparison. These are user-supplied experimental results, not independently reproduced in this publication task. The website states their measurement scope and makes no task-success inference.
 
-Chinese and English are shown together in static HTML and Markdown; no language toggle or JavaScript is needed. The technical routes are also bilingual. Independent refined-depth policy input/supervision, complete simulator migration and RUA remain further experiments.
+The Profile keeps paired Chinese/English Markdown. The website displays one language at a time through header buttons, remembers the choice locally and switches localized SVG diagrams. Chinese remains readable without JavaScript. Independent refined-depth policy input/supervision, complete simulator migration and RUA remain further experiments.
+
+The working-principles section, diagram legends/captions and homepage collaboration block were removed at the user’s request. The overview ends with emerging research directions such as RUA. Maintenance source and commands are documented in EDITING_GUIDE_ZH.md.

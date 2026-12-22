@@ -20,7 +20,7 @@
       video.controls = true;
       video.playsInline = true;
       video.preload = "metadata";
-      video.setAttribute("aria-label", entry.caption || "项目演示 / Project demonstration");
+      video.setAttribute("aria-label", entry.caption || (document.documentElement?.lang === "en" ? "Project demonstration" : "项目演示"));
       const poster = assetURL(entry.poster);
       if (poster) video.poster = poster;
       const captions = assetURL(entry.captions);
@@ -37,7 +37,8 @@
         if (slot.querySelector(".media-error")) return;
         const error = document.createElement("p");
         error.className = "media-error";
-        error.textContent = "视频暂不可用，请稍后重试。 / Video unavailable. Please try again later.";
+        error.textContent = document.documentElement?.lang === "en"
+          ? "Video unavailable. Please try again later." : "视频暂不可用，请稍后重试。";
         error.setAttribute("role", "status");
         slot.append(error);
       });

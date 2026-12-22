@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
+  <title id="title">lingbot technical route</title>
+  <desc id="desc">Technical route</desc>
+  <rect width="1680" height="430" fill="white" />
+  <rect x="20.0" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="281.6666666666667" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Data / embodiment mapping</text>
+  <text x="281.6666666666667" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">R1Arm &amp; camera roles</text>
+  <path d="M543.3333333333334 95 H572.3333333333334 M566.3333333333334 91 L572.3333333333334 95 L566.3333333333334 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="578.3333333333334" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Existing frozen teachers</text>
+  <text x="840.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Geometry / video teachers</text>
+  <path d="M1101.6666666666667 95 H1130.6666666666667 M1124.6666666666667 91 L1130.6666666666667 95 L1124.6666666666667 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1136.6666666666667" y="25" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1398.3333333333335" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">LoRA / FSDP training</text>
+  <text x="1398.3333333333335" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Loss, LR &amp; reload checks</text>
+  <rect x="20.0" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="281.6666666666667" y="283.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Independent depth prior</text>
+  <text x="281.6666666666667" y="331.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Frozen MoGe-2</text>
+  <path d="M543.3333333333334 300 H572.3333333333334 M566.3333333333334 296 L572.3333333333334 300 L566.3333333333334 304" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="578.3333333333334" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="283.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Depth refinement</text>
+  <text x="840.0" y="331.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Analysis workflow</text>
+  <path d="M1101.6666666666667 300 H1130.6666666666667 M1124.6666666666667 296 L1130.6666666666667 300 L1124.6666666666667 304" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1136.6666666666667" y="230" width="523.3333333333334" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text x="1398.3333333333335" y="283.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Future policy input / loss</text>
+  <text x="1398.3333333333335" y="331.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Further study, not integrated</text>
+  <text x="840" y="208" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="17" fill="#63727e">Independent analysis; original training teachers retained</text>
+</svg>

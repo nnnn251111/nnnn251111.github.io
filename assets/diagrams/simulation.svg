@@ -1,36 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
-<title id="title">simulation 中英文技术路线 / Bilingual technical route</title>
-<desc id="desc">Blue rounded boxes show project stages. Dashed boxes indicate further experiments.</desc>
-<rect width="1680" height="430" fill="white"/>
-<rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="170.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">LIBERO 源示范</text>
-<text x="170.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">LIBERO demonstrations</text>
-<text x="170.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">五任务、250 episodes</text>
-<text x="170.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">5 tasks / 250 episodes</text>
-<path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="505.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">XML／资产重建</text>
-<text x="505.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">XML / asset reconstruction</text>
-<text x="505.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">网格、纹理与初始位姿</text>
-<text x="505.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Meshes, textures &amp; poses</text>
-<path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5"/>
-<text x="840.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">Panda 坐标标定</text>
-<text x="840.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Panda frame calibration</text>
-<text x="840.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">TCP 正运动学对照</text>
-<text x="840.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">TCP forward-kinematics fit</text>
-<path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5"/>
-<text x="1175.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">可执行场景与采集</text>
-<text x="1175.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">Executable scenes / data</text>
-<text x="1175.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">后续：接触与成功条件</text>
-<text x="1175.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Next: contacts &amp; success</text>
-<path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6"/>
-<rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5"/>
-<text x="1510.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">IL／VLA 与 RUA</text>
-<text x="1510.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8">IL / VLA &amp; RUA studies</text>
-<text x="1510.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">后续：训练与 rollout</text>
-<text x="1510.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8">Next: training &amp; rollouts</text>
-<text x="840" y="310" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">实线为已完成基础；虚线为后续阶段。坐标拟合不等同于接触、动力学或任务成功等价。</text>
-<text x="840" y="346" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" fill="#506b83">Solid boxes: completed foundations. Dashed boxes: next stages. Frame fitting does not establish contact, dynamics or task equivalence.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="280" viewBox="0 0 1680 280" role="img" aria-labelledby="title desc">
+  <title id="title">simulation 中英文技术路线 / Bilingual technical route</title>
+  <desc id="desc">Technical route</desc>
+  <rect width="1680" height="280" fill="white" />
+  <rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="170.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">LIBERO 源示范</text>
+  <text x="170.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">LIBERO demonstrations</text>
+  <text x="170.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">五任务、250 episodes</text>
+  <text x="170.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">5 tasks / 250 episodes</text>
+  <path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="505.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">XML／资产重建</text>
+  <text x="505.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">XML / asset reconstruction</text>
+  <text x="505.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">网格、纹理与初始位姿</text>
+  <text x="505.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Meshes, textures &amp; poses</text>
+  <path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">Panda 坐标标定</text>
+  <text x="840.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Panda frame calibration</text>
+  <text x="840.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">TCP 正运动学对照</text>
+  <text x="840.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">TCP forward-kinematics fit</text>
+  <path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text x="1175.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">可执行场景与采集</text>
+  <text x="1175.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">Executable scenes / data</text>
+  <text x="1175.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">后续：接触与成功条件</text>
+  <text x="1175.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Next: contacts &amp; success</text>
+  <path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text x="1510.0" y="128" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="148.0">IL／VLA 与 RUA</text>
+  <text x="1510.0" y="156" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="148.0">IL / VLA &amp; RUA studies</text>
+  <text x="1510.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="196.0">后续：训练与 rollout</text>
+  <text x="1510.0" y="216" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="196.0">Next: training &amp; rollouts</text>
 </svg>

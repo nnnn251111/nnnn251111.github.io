@@ -86,6 +86,29 @@ class PortfolioTest(unittest.TestCase):
             for private_detail in ['同济大学','苏州大学','18896938258 |','2025.09','GPA','宇树科技']:
                 self.assertNotIn(private_detail,text)
 
+    def test_language_switch_and_removed_content(self):
+        for path in [ROOT/'index.html', *(ROOT/'projects').glob('*.html')]:
+            text=path.read_text();page=Page(text)
+            buttons=[a for t,a in page.tags if t=='button' and 'data-set-language' in a]
+            self.assertEqual({a['data-set-language'] for a in buttons}, {'zh-CN','en'})
+            self.assertTrue(any(t=='script' and a.get('src','').endswith('/language.js') for t,a in page.tags))
+            self.assertNotIn('<figcaption',text)
+            for deleted in ['Data and control define the policy','Perception should support action','Validate in stages','Solid blue boxes','交流与合作','CONTACT &amp; COLLABORATION']:
+                self.assertNotIn(deleted,text)
+        for key in KEYS | {'overview'}:
+            for language in ['zh','en']:
+                root=ET.parse(ROOT/f'assets/diagrams/{key}.{language}.svg').getroot()
+                content=''.join(root.itertext())
+                if language=='en':self.assertNotRegex(content, '[\u4e00-\u9fff]')
+        overview=(ROOT/'assets/diagrams/overview.svg').read_text()
+        self.assertIn('未来新兴路线的尝试',overview)
+        self.assertNotIn('仿真与进一步实验',overview)
+        profile=ROOT.parent/'nnnn251111/README.md'
+        if profile.exists():self.assertNotIn('Working principles',profile.read_text())
+        css=(ROOT/'assets/style.css').read_text()
+        self.assertIn('html[lang="zh-CN"] [lang="en"]',css)
+        self.assertIn('html[lang="en"] [lang="zh-CN"]',css)
+
     def test_no_fake_identity_or_analytics(self):
         html='\n'.join(p.read_text() for p in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')])
         for name in ['Yifu Yuan','Yanjie Ze','Kishan Grewal','Yihao Liu','gtag(','google-analytics']:

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
+  <title id="title">qspi 技术路线</title>
+  <desc id="desc">Technical route</desc>
+  <rect width="1680" height="430" fill="white" />
+  <rect x="20.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="170.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">头部首帧候选</text>
+  <text x="170.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">SAM3 分割</text>
+  <path d="M320.0 95 H349.0 M343.0 91 L349.0 95 L343.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="355.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="505.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">语义目标选择</text>
+  <text x="505.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">Qwen3-VL 候选 ID</text>
+  <path d="M655.0 95 H684.0 M678.0 91 L684.0 95 L678.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="690.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">目标与目的地跟踪</text>
+  <text x="840.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">SAM3 前向跟踪</text>
+  <path d="M990.0 95 H1019.0 M1013.0 91 L1019.0 95 L1013.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1025.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1175.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">一致的视觉预处理</text>
+  <text x="1175.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">前景保留、背景 × 0.1</text>
+  <path d="M1325.0 95 H1354.0 M1348.0 91 L1354.0 95 L1348.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1360.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1510.0" y="78.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">π0.5 策略执行</text>
+  <text x="1510.0" y="126.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">原始腕部 RGB 同时输入</text>
+  <rect x="1360" y="210" width="300" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1510.0" y="263.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">腕部相机原图</text>
+  <text x="1510.0" y="311.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">保持原始视觉输入</text>
+  <path d="M1510 210 V171 M1506 177 L1510 171 L1514 177" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <text x="840" y="382" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" fill="#506b83">逆向 episode／终态信息仅用于离线教师；部署不使用未来观测。RGB RTC 为独立路线，联合方案待验证。</text>
+</svg>

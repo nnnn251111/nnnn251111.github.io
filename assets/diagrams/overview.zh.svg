@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="280" viewBox="0 0 1680 280" role="img" aria-labelledby="title desc">
+  <title id="title">overview 技术路线</title>
+  <desc id="desc">Technical route</desc>
+  <rect width="1680" height="280" fill="white" />
+  <rect x="20.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="170.0" y="148.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">人类动作与示范</text>
+  <text x="170.0" y="196.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">遥操作与同步采集</text>
+  <path d="M320.0 165 H349.0 M343.0 161 L349.0 165 L343.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="355.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="505.0" y="148.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">数据与动作约定</text>
+  <text x="505.0" y="196.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">标定、映射与时间对齐</text>
+  <path d="M655.0 165 H684.0 M678.0 161 L684.0 165 L678.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="690.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="148.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">IL／VLA 策略适配</text>
+  <text x="840.0" y="196.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">训练、微调与部署</text>
+  <path d="M990.0 165 H1019.0 M1013.0 161 L1019.0 165 L1013.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1025.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1175.0" y="148.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">感知与几何增强</text>
+  <text x="1175.0" y="196.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">目标身份与教师辅助</text>
+  <path d="M1325.0 165 H1354.0 M1348.0 161 L1354.0 165 L1348.0 169" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1360.0" y="95" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text x="1510.0" y="148.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8">未来新兴路线的尝试</text>
+  <text x="1510.0" y="196.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8">RUA 等，持续探索</text>
+</svg>
