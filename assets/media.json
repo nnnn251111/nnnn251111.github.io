@@ -1,0 +1,32 @@
+{
+  "teleoperation": {
+    "src": "",
+    "poster": "",
+    "caption": "",
+    "captions": ""
+  },
+  "policy-learning": {
+    "src": "",
+    "poster": "",
+    "caption": "",
+    "captions": ""
+  },
+  "qspi": {
+    "src": "",
+    "poster": "",
+    "caption": "",
+    "captions": ""
+  },
+  "lingbot": {
+    "src": "",
+    "poster": "",
+    "caption": "",
+    "captions": ""
+  },
+  "simulation": {
+    "src": "",
+    "poster": "",
+    "caption": "",
+    "captions": ""
+  }
+}

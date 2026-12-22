@@ -1,0 +1,17 @@
+# Content and reference notes
+
+The confirmed public identity is Niu Tao, with contact email 18896938258@163.com and GitHub username `nnnn251111`. Institution, role, education and other personal details are omitted as requested.
+
+Project facts are grounded in the four prepared project READMEs and validation-scope documents in the adjacent publication workspace. Teleoperation links to https://github.com/unitreerobotics/R1-7A. Generic upstream model/algorithm contributions are credited in those repositories; the portfolio describes robot integration and experiments, not authorship of ACT, pi0.5, SAM3, Qwen or LingBot.
+
+Design references supplied by the user:
+
+- https://github.com/YanjieZe — research projects grouped in a scan-friendly table.
+- https://github.com/bingogome — explicit contribution descriptions.
+- https://kishangrewal.com/ — demonstrations paired with substantive technical explanations.
+- https://yifuyuan.github.io/ — restrained academic layout, clear project hierarchy and whitespace.
+- User-supplied mermaid-diagram.png — original light-blue rounded process boxes with gray connectors. New diagrams use this visual grammar and original project labels.
+
+All text and diagram assets here are original; no reference-site biographies, results, photos, video or code were copied. The actual project videos will be supplied later. The first three projects have honest pending-demo areas; LingBot and SIM-VLA-RUA media regions are deliberately blank. Technical descriptions are available without JavaScript.
+
+The segmented QSpi policy and RGB guided RTC remain separate deployment routes. Independent LingBot-Depth-v0.5 input/supervision and executable simulation migration/RUA remain future experiments.
