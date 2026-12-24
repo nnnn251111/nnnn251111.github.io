@@ -58,11 +58,13 @@ class PortfolioTest(unittest.TestCase):
             'teleoperation':['teleop-single','teleop-dual'],
             'policy-learning':['policy-towel','policy-act','policy-tea','policy-base-success','policy-rtc','policy-base-failure','policy-rtc-failure'],
             'qspi':['qspi-method','qspi-examples'],
-            'lingbot':['lingbot-depth','lingbot-deployment']}
+            'lingbot':['lingbot-execution','lingbot-visualization']}
         for key,names in expected.items():
             self.assertEqual([Path(c['src']).stem for c in config[key]['clips']],names)
         self.assertEqual([c['start'] for c in config['hero']['chapters']],[0,8,16,24])
         self.assertEqual(config['simulation']['src'],'')
+        self.assertEqual([c['title']['zh'] for c in config['policy-learning']['clips']][1:5], ['插试管尝试','长时序倒茶任务尝试','基础策略','π₀.₅ + RTC'])
+        self.assertEqual([c['title']['zh'] for c in config['lingbot']['clips']], ['真机执行','同步深度展示'])
         for path in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')]:
             for tag,attrs in Page(path.read_text()).tags:
                 if 'data-media' in attrs:
@@ -137,9 +139,11 @@ class PortfolioTest(unittest.TestCase):
         self.assertIn('逆向 episode 标签',qspi)
         manifest=json.loads((ROOT/'production/edit_manifest.json').read_text())
         sources=[segment['file'] for export in manifest for segment in export['segments']]
-        self.assertEqual(len(sources),21)
-        self.assertEqual(len(set(sources)),21)
-        self.assertEqual([s['file'] for m in manifest if m['key']=='lingbot-deployment' for s in m['segments']],
+        self.assertEqual(len(sources),20)
+        self.assertEqual(len(set(sources)),20)
+        self.assertEqual([s['file'] for m in manifest if m['key']=='qspi-examples' for s in m['segments']], [f'qspi-showcase/episode_{i}.mp4' for i in ['099','100','114','125','160']])
+        self.assertNotIn('note', json.loads((ROOT/'assets/media.json').read_text())['qspi']['clips'][1])
+        self.assertEqual([s['file'] for m in manifest if m['key'] in {'lingbot-execution','lingbot-visualization'} for s in m['segments']],
                          ['4/lingbot_真机部署_1.mp4','4/Lingbot_部署_1.mp4'])
 
     def test_no_fake_identity_or_analytics(self):

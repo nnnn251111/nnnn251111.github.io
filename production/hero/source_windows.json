@@ -36,28 +36,21 @@
   },
   {
     "asset": "qspi1",
-    "source": "3/QSpi1.mp4",
+    "source": "qspi-showcase/episode_099.mp4",
     "start": 5,
     "duration": 8,
     "speed": 1
   },
   {
     "asset": "qspi3",
-    "source": "3/QSpi3.mp4",
+    "source": "qspi-showcase/episode_114.mp4",
     "start": 5,
     "duration": 8,
     "speed": 1
   },
   {
     "asset": "qspi5",
-    "source": "3/QSpi5.mp4",
-    "start": 4,
-    "duration": 8,
-    "speed": 1
-  },
-  {
-    "asset": "depth",
-    "source": "4/Lingbot方案深度估计初步尝试.mp4",
+    "source": "qspi-showcase/episode_160.mp4",
     "start": 4,
     "duration": 8,
     "speed": 1

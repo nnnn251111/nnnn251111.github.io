@@ -191,81 +191,75 @@
     "key": "qspi-examples",
     "src": "assets/videos/qspi-examples.mp4",
     "poster": "assets/posters/qspi-examples.jpg",
-    "duration": 89.335,
-    "width": 640,
-    "height": 400,
+    "duration": 116.968,
+    "width": 1920,
+    "height": 1080,
     "segments": [
       {
-        "file": "3/QSpi1.mp4",
+        "file": "qspi-showcase/episode_099.mp4",
         "start": 0,
-        "duration": 18.467,
-        "source_duration": 18.458333
+        "duration": 22.034,
+        "source_duration": 22.033333
       },
       {
-        "file": "3/QSpi2.mp4",
-        "start": 18.467,
-        "duration": 17.634,
-        "source_duration": 17.625
+        "file": "qspi-showcase/episode_100.mp4",
+        "start": 22.034,
+        "duration": 24.0,
+        "source_duration": 24.0
       },
       {
-        "file": "3/QSpi3.mp4",
-        "start": 36.101,
-        "duration": 17.8,
-        "source_duration": 17.791667
+        "file": "qspi-showcase/episode_114.mp4",
+        "start": 46.034,
+        "duration": 23.167,
+        "source_duration": 23.166667
       },
       {
-        "file": "3/QSpi4.mp4",
-        "start": 53.901,
-        "duration": 18.934,
-        "source_duration": 18.916667
+        "file": "qspi-showcase/episode_125.mp4",
+        "start": 69.201,
+        "duration": 24.467,
+        "source_duration": 24.466667
       },
       {
-        "file": "3/QSpi5.mp4",
-        "start": 72.835,
-        "duration": 16.5,
-        "source_duration": 16.5
+        "file": "qspi-showcase/episode_160.mp4",
+        "start": 93.668,
+        "duration": 23.3,
+        "source_duration": 23.3
       }
     ],
-    "bytes": 1862547
+    "bytes": 17068646
   },
   {
-    "key": "lingbot-depth",
-    "src": "assets/videos/lingbot-depth.mp4",
-    "poster": "assets/posters/lingbot-depth.jpg",
-    "duration": 18.0,
-    "width": 640,
-    "height": 352,
-    "segments": [
-      {
-        "file": "4/Lingbot方案深度估计初步尝试.mp4",
-        "start": 0,
-        "duration": 18.0,
-        "source_duration": 18.0
-      }
-    ],
-    "bytes": 441668
-  },
-  {
-    "key": "lingbot-deployment",
-    "src": "assets/videos/lingbot-deployment.mp4",
-    "poster": "assets/posters/lingbot-deployment.jpg",
-    "duration": 51.301,
-    "width": 1280,
-    "height": 720,
+    "key": "lingbot-execution",
+    "src": "assets/videos/lingbot-execution.mp4",
+    "poster": "assets/posters/lingbot-execution.jpg",
+    "duration": 20.434,
+    "width": 720,
+    "height": 1280,
     "segments": [
       {
         "file": "4/lingbot_真机部署_1.mp4",
         "start": 0,
         "duration": 20.434,
         "source_duration": 20.433333
-      },
+      }
+    ],
+    "bytes": 2245288
+  },
+  {
+    "key": "lingbot-visualization",
+    "src": "assets/videos/lingbot-visualization.mp4",
+    "poster": "assets/posters/lingbot-visualization.jpg",
+    "duration": 30.867,
+    "width": 1280,
+    "height": 720,
+    "segments": [
       {
         "file": "4/Lingbot_部署_1.mp4",
-        "start": 20.434,
+        "start": 0,
         "duration": 30.867,
         "source_duration": 30.866667
       }
     ],
-    "bytes": 2825097
+    "bytes": 1866089
   }
 ]

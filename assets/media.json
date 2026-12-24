@@ -55,36 +55,32 @@
         "src": "assets/videos/policy-act.mp4",
         "poster": "assets/posters/policy-act.jpg",
         "title": {
-          "zh": "双臂 ACT 演示",
-          "en": "Dual-arm ACT demonstration"
+          "zh": "插试管尝试",
+          "en": "Test-tube insertion attempt"
         }
       },
       {
         "src": "assets/videos/policy-tea.mp4",
         "poster": "assets/posters/policy-tea.jpg",
         "title": {
-          "zh": "R1Arm 倒茶",
-          "en": "R1Arm tea pouring"
+          "zh": "长时序倒茶任务尝试",
+          "en": "Long-horizon tea-pouring attempt"
         }
       },
       {
         "src": "assets/videos/policy-base-success.mp4",
         "poster": "assets/posters/policy-base-success.jpg",
         "title": {
-          "zh": "π₀.₅ 基础策略：成功示例 1–2",
-          "en": "π₀.₅ base: success examples 1–2"
-        },
-        "note": {
-          "zh": "两段原始示例顺序拼接，保留原始播放速度。",
-          "en": "Two source examples joined in order at their original playback speed."
+          "zh": "基础策略",
+          "en": "Base policy"
         }
       },
       {
         "src": "assets/videos/policy-rtc.mp4",
         "poster": "assets/posters/policy-rtc.jpg",
         "title": {
-          "zh": "π₀.₅ + RTC：示例 1–2",
-          "en": "π₀.₅ + RTC: examples 1–2"
+          "zh": "π₀.₅ + RTC",
+          "en": "π₀.₅ + RTC"
         }
       },
       {
@@ -132,10 +128,6 @@
         "title": {
           "zh": "候选 ID 选择与 SAM3 跟踪：五例合集",
           "en": "Candidate-ID selection & SAM3 tracking: five examples"
-        },
-        "note": {
-          "zh": "已记录观测上的感知与策略推理可视化；不作为五次真机闭环成功的证明。",
-          "en": "Perception/policy inference visualized on recorded observations; this is not evidence of five successful closed-loop robot trials."
         }
       }
     ]
@@ -143,23 +135,23 @@
   "lingbot": {
     "clips": [
       {
-        "src": "assets/videos/lingbot-depth.mp4",
-        "poster": "assets/posters/lingbot-depth.jpg",
+        "src": "assets/videos/lingbot-execution.mp4",
+        "poster": "assets/posters/lingbot-execution.jpg",
         "title": {
-          "zh": "MoGe-2 → LingBot-Depth：深度初探",
-          "en": "MoGe-2 → LingBot-Depth: initial depth study"
+          "zh": "真机执行",
+          "en": "Robot execution"
         }
       },
       {
-        "src": "assets/videos/lingbot-deployment.mp4",
-        "poster": "assets/posters/lingbot-deployment.jpg",
+        "src": "assets/videos/lingbot-visualization.mp4",
+        "poster": "assets/posters/lingbot-visualization.jpg",
         "title": {
-          "zh": "真机执行与同步深度展示",
-          "en": "Robot execution & depth visualization"
+          "zh": "同步深度展示",
+          "en": "Synchronized depth visualization"
         },
         "note": {
-          "zh": "先展示真机外部视角，再展示 RGB／估计深度。深度用于独立分析，尚未作为新增策略输入。",
-          "en": "External robot view followed by RGB/estimated-depth visualization. Depth remains an independent analysis path, not a new policy input."
+          "zh": "展示 RGB 与估计深度；深度用于独立分析，尚未作为新增策略输入。",
+          "en": "RGB and estimated-depth visualization. Depth remains an independent analysis path, not a new policy input."
         }
       }
     ]

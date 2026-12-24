@@ -1,6 +1,6 @@
 # 演示视频：剪辑来源、网页顺序与重新导出
 
-本轮仅使用用户提供的 `/home/karthus_chen/nt/ys视频/1` 至 `4` 中 21 个 MP4，原始素材未修改。网站交付 13 条项目视频与 1 条首页背景视频，总大小约 84.7 MB；音轨移除以用于网页展示，没有生成音乐、语音或机器人动作。
+本轮使用用户提供的 20 个 MP4：`/home/karthus_chen/nt/ys视频/1` 至 `4` 中的 15 个素材，以及 QSπ `v3_complete` 中的 5 个 episode，原始素材未修改。网站交付 13 条项目视频与 1 条首页背景视频，音轨移除以用于网页展示，没有生成音乐、语音或机器人动作。
 
 ## 两套技能各自承担的工作
 
@@ -14,9 +14,9 @@
 | 部分 | 网页中的播放顺序 |
 | --- | --- |
 | 遥操作 | 单臂遥操 → 双臂遥操 |
-| IL／VLA | 叠毛巾 → 双臂 ACT → 倒茶 → π0.5 base 成功 1+2 → RTC 1+2 → base 失败 1+2 → RTC 失败 |
-| QSπ | 终态锚定教师与逆向 episode 标签方案 → QSpi1～5 合集 |
-| LingBot | MoGe-2→LingBot-Depth 初步尝试 → 真机外部视角 + RGB／深度展示合集 |
+| IL／VLA | 叠毛巾 → 插试管尝试 → 长时序倒茶任务尝试 → 基础策略 → π0.5 + RTC → base 失败 1+2 → RTC 失败 |
+| QSπ | 终态锚定教师与逆向 episode 标签方案 → episode_099 → 100 → 114 → 125 → 160 合集 |
+| LingBot | 真机执行、同步深度展示两个独立选项；已移除深度初探视频 |
 | SIM-VLA-RUA | 保持未完待续 |
 
 每个项目默认显示第一条的封面，点击标题或原生播放控件后播放；播放完自动进入下一条，到最后一条停止。首页和详情页共享 `assets/media.json`。竖屏素材使用 contain 保留完整视野；不同尺寸合并时加留边，不裁掉任务对象。
@@ -71,7 +71,7 @@ python3 tools/render_project_media.py /home/karthus_chen/nt/ys视频
 
 ## 重新渲染背景
 
-`production/hero/` 包含四个 HTML 场景、11 个短片资产、时间窗记录和可编辑源文件。修改各场景视频的 `data-start`／`data-duration`、位置及尺寸即可调整组合。不要裁掉记录中的身份／证据标签。
+`production/hero/` 包含四个 HTML 场景、10 个短片资产、时间窗记录和可编辑源文件。修改各场景视频的 `data-start`／`data-duration`、位置及尺寸即可调整组合。不要裁掉记录中的身份／证据标签。
 
 人工终端可使用锁定版本：
 
@@ -108,3 +108,5 @@ git push origin main
 ```
 
 完整的通用维护流程仍见 `docs/EDITING_GUIDE_ZH.md`。当前 `verify_media.py` 会检查 14 条交付视频；将来增删最终视频时相应调整数量检查。
+
+QSπ 五例默认源目录为 `/home/karthus_chen/nt/QSpi/outputs/showcase_20261221/v3_complete`，可通过重导出脚本的第二个位置参数覆盖。清单中的 `qspi-showcase/` 对应该目录。

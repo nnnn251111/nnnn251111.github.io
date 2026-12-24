@@ -3,6 +3,7 @@ from pathlib import Path
 import subprocess,json,concurrent.futures,sys
 SRC=Path(sys.argv[1] if len(sys.argv)>1 else '/home/karthus_chen/nt/ys视频');SITE=Path(__file__).resolve().parents[1];ROOT=SITE/'production'
 WORK=ROOT/'normalized';WORK.mkdir(exist_ok=True)
+QSPI=Path(sys.argv[2] if len(sys.argv)>2 else '/home/karthus_chen/nt/QSpi/outputs/showcase_20261221/v3_complete')
 # Only the measured trailing black intervals are trimmed; no task footage is removed.
 TRIMS={'2/PI05_RTC_2.mp4':26.866667,'2/PI05_RTC_失败情况1.mp4':11.266667}
 JOBS=[
@@ -12,15 +13,15 @@ JOBS=[
 ('policy-rtc',['2/PI05_RTC_1.mp4','2/PI05_RTC_2.mp4'],720,1280),
 ('policy-base-failure',['2/PI05_base_失败情况1.mp4','2/PI05_base_失败情况2.mp4'],720,1280),
 ('policy-rtc-failure',['2/PI05_RTC_失败情况1.mp4'],720,1280),
-('qspi-method',['3/QSpi方案.mp4'],1920,1080),('qspi-examples',[f'3/QSpi{i}.mp4' for i in range(1,6)],640,400),
-('lingbot-depth',['4/Lingbot方案深度估计初步尝试.mp4'],640,352),
-('lingbot-deployment',['4/lingbot_真机部署_1.mp4','4/Lingbot_部署_1.mp4'],1280,720)]
+('qspi-method',['3/QSpi方案.mp4'],1920,1080),('qspi-examples',[f'qspi-showcase/episode_{i}.mp4' for i in ['099','100','114','125','160']],1920,1080),
+('lingbot-execution',['4/lingbot_真机部署_1.mp4'],720,1280),
+('lingbot-visualization',['4/Lingbot_部署_1.mp4'],1280,720)]
 def run(cmd):subprocess.run(cmd,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
 def probe(path):return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(path)]))
 def make(job):
  key,files,w,h=job;segments=[];boundaries=[];total=0
  for i,name in enumerate(files):
-  original=SRC/name;meta=probe(original);v=next(s for s in meta['streams'] if s['codec_type']=='video');dur=min(float(v.get('duration',meta['format']['duration'])),TRIMS.get(name,1e9));out=WORK/f'{key}-{i}.mp4'
+  original=QSPI/name.split('/',1)[1] if name.startswith('qspi-showcase/') else SRC/name;meta=probe(original);v=next(s for s in meta['streams'] if s['codec_type']=='video');dur=min(float(v.get('duration',meta['format']['duration'])),TRIMS.get(name,1e9));out=WORK/f'{key}-{i}.mp4'
   if not out.exists():
    vf=f'scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:color=0x111b24,setsar=1,fps=30'
    # Short fades at concatenation boundaries, without overlap or omitted source frames.
