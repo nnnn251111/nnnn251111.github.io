@@ -1,30 +1,9 @@
-# Adding project videos
+# Project video playlists
 
-Edit `assets/media.json`; the same entry updates both the homepage and its project page. No HTML change or build is required. Empty `src` entries generate no player/request. GeoBridge/LingBot and SimFoundry/SIM-VLA-RUA show 未完待续 / To be continued until a source is provided.
+Video editing, source attribution, exact order, re-render commands and publishing instructions are documented in [中文视频维护说明](VIDEO_PRODUCTION_ZH.md).
 
-Project keys:
+`assets/media.json` holds `hero`, four `clips` playlists and an empty simulation entry. Each clip has `src`, `poster`, a translated `title`, and optionally translated `note`, WebVTT `captions` and `captionsLanguage`. The homepage and project details share each playlist.
 
-| Key | Project | Planned media |
-| --- | --- | --- |
-| teleoperation | MotionBridge / R1Arm | Single/dual-arm teleoperation and data capture |
-| policy-learning | PolicyFoundry (IL / VLA) | Pick-place, towels, visually confusing objects |
-| qspi | QSπ | Target selection/tracking and robot execution; distinguish offline visualizations |
-| lingbot | GeoBridge / LingBot | To be continued |
-| simulation | SimFoundry / SIM-VLA-RUA | To be continued |
+Project videos load on demand and use native controls. Clicking a selector plays that item; ending advances to the next item and stops at the final item. Background autoplay is muted and respects reduced motion. Empty projects keep their static placeholder. Only local project assets or HTTPS media URLs are accepted.
 
-Example, once the actual files exist:
-
-```json
-{
-  "src": "assets/videos/r1arm-teleoperation.mp4",
-  "poster": "assets/videos/r1arm-teleoperation.jpg",
-  "caption": "R1Arm dual-arm teleoperation demonstration.",
-  "captions": "assets/videos/r1arm-teleoperation.en.vtt"
-}
-```
-
-Use H.264/AAC MP4 with a browser-compatible pixel format and fast-start metadata, or WebM supported by the target browsers. Keep normal speed and any editing/acceleration disclosed in the caption. Add WebVTT captions if the video contains meaningful speech/audio. Playback is user-controlled with native controls, no forced autoplay.
-
-Use local paths relative to the site root or an HTTPS URL serving an actual video file with byte-range access. A YouTube watch-page URL is not an MP4 source. Large videos should be hosted externally instead of growing the source repository; GitHub's normal file limits still apply. Test the actual source, seeking and mobile playback after adding it.
-
-Three first-project slots are reserved but no demonstration media has been copied from local experiments without your selection. The two later-project slots deliberately have no image or placeholder copy.
+Do not substitute a YouTube/Bilibili webpage for a direct MP4 URL. Keep raw footage, model weights and datasets out of the website repository. The shipped exports preserve source playback speed; only measured black tails were removed. Captions burned into the supplied QSπ and LingBot footage retain their original language when the webpage switches language.

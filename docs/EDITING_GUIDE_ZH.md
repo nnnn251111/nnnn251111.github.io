@@ -65,22 +65,11 @@ python3 tools/export_diagrams.py
 
 导出使用本机已安装的 ImageMagick `convert` 与 Noto CJK 字体；这两个工具仅用于编辑时导图，网站访问者不需要安装。换电脑后若缺少工具，可在 Ubuntu 安装 `imagemagick` 与 `fonts-noto-cjk`。当前脚本使用字体路径 `/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc`，其他系统需调整。
 
-## 4. 加视频
+## 4. 加视频或修改播放顺序
 
-先将真实视频放入网站 `assets/videos/`，再修改 `assets/media.json` 对应项目，例如：
+现在已经接入实际视频，配置升级为每个项目的 `clips` 列表；列表顺序就是播放顺序。每条包含 `src`、`poster`、`title.zh`、`title.en`，可选 `note` 与字幕。首页和详情页共用配置。网页顶部的 32 秒背景在 `hero` 中配置。
 
-```json
-"teleoperation": {
-  "src": "assets/videos/teleoperation.mp4",
-  "poster": "assets/videos/teleoperation.jpg",
-  "caption": "R1Arm teleoperation demonstration",
-  "captions": ""
-}
-```
-
-只替换现有同名条目，整个文件必须保持合法 JSON，条目之间保留逗号。`poster` 和 `captions` 可留空；`captions` 如填写应指向 WebVTT 字幕。相同配置同时用于首页和详情页，不需要改 HTML。较大的视频可使用可靠的 HTTPS 视频直链；普通 YouTube／Bilibili 页面链接不是 MP4 直链，不能直接填进 `src`。
-
-`lingbot`、`simulation` 的 `src` 留空时显示“未完待续”或“To be continued”；填入可用视频后会替换为播放器。不要填写尚不存在的文件。视频较大时不要直接反复提交到 Git，先压缩或使用外部视频托管；数据集、权重和训练日志不放在主页仓库。
+请看 [视频剪辑、技术标签、配置实例与重导出教程](VIDEO_PRODUCTION_ZH.md)。素材内烧录的中文说明不会由网页语言按钮自动翻译。SIM-VLA-RUA 无视频，继续显示未完待续；LingBot 已提供视频，后续深度进入策略等探索仍标注未完待续。
 
 ## 5. 在本机预览
 
@@ -103,6 +92,8 @@ cd /home/karthus_chen/nt/GIT/nnnn251111.github.io
 python3 check_site.py
 node tests_language.cjs
 node tests_media.cjs
+# 修改视频后还可完整解码检查
+python3 tools/verify_media.py
 git diff --check
 git status --short
 git diff

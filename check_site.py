@@ -29,7 +29,10 @@ class PortfolioTest(unittest.TestCase):
                 if tag=='img':
                     self.assertTrue(attrs.get('alt'),path)
                     self.assertIn('width',attrs);self.assertIn('height',attrs)
-                if tag=='video': self.fail('Empty configuration must not ship broken static video players')
+                if tag=='video':
+                    self.assertIn('data-hero-video',attrs)
+                    self.assertIn('muted',attrs)
+                    self.assertIn('playsinline',attrs)
                 for attribute in ('href','src'):
                     target=attrs.get(attribute)
                     if not target:continue
@@ -42,13 +45,24 @@ class PortfolioTest(unittest.TestCase):
                         self.assertTrue(any(a.get('id')==url.fragment for t,a in dest.tags),target)
     def test_honest_media_slots(self):
         config=json.loads((ROOT/'assets/media.json').read_text())
-        self.assertEqual(set(config),KEYS)
+        self.assertEqual(set(config),KEYS|{'hero'})
         for entry in config.values():
-            self.assertIsInstance(entry['src'],str)
-            if not entry['src']:continue
-            url=urlsplit(entry['src'])
-            if url.scheme:self.assertEqual(url.scheme,'https')
-            else:self.assertTrue((ROOT/unquote(url.path)).is_file(),entry['src'])
+            for clip in entry.get('clips',[entry]):
+                self.assertIsInstance(clip['src'],str)
+                if not clip['src']:continue
+                url=urlsplit(clip['src'])
+                if url.scheme:self.assertEqual(url.scheme,'https')
+                else:self.assertTrue((ROOT/unquote(url.path)).is_file(),clip['src'])
+                if clip.get('poster'):self.assertTrue((ROOT/clip['poster']).is_file())
+        expected={
+            'teleoperation':['teleop-single','teleop-dual'],
+            'policy-learning':['policy-towel','policy-act','policy-tea','policy-base-success','policy-rtc','policy-base-failure','policy-rtc-failure'],
+            'qspi':['qspi-method','qspi-examples'],
+            'lingbot':['lingbot-depth','lingbot-deployment']}
+        for key,names in expected.items():
+            self.assertEqual([Path(c['src']).stem for c in config[key]['clips']],names)
+        self.assertEqual([c['start'] for c in config['hero']['chapters']],[0,8,16,24])
+        self.assertEqual(config['simulation']['src'],'')
         for path in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')]:
             for tag,attrs in Page(path.read_text()).tags:
                 if 'data-media' in attrs:
@@ -113,6 +127,20 @@ class PortfolioTest(unittest.TestCase):
         css=(ROOT/'assets/style.css').read_text()
         self.assertIn('html[lang="zh-CN"] [lang="en"]',css)
         self.assertIn('html[lang="en"] [lang="zh-CN"]',css)
+
+    def test_core_methods_and_source_coverage(self):
+        html=(ROOT/'index.html').read_text()
+        for term in ['Placo QP 约束 IK','动作表征对齐','终态锚定教师','逆向 episode 标签','几何／视频教师蒸馏','Panda TCP 标定']:
+            self.assertIn(term,html)
+        qspi=(ROOT/'assets/diagrams/qspi.svg').read_text()
+        self.assertIn('终态锚定教师',qspi)
+        self.assertIn('逆向 episode 标签',qspi)
+        manifest=json.loads((ROOT/'production/edit_manifest.json').read_text())
+        sources=[segment['file'] for export in manifest for segment in export['segments']]
+        self.assertEqual(len(sources),21)
+        self.assertEqual(len(set(sources)),21)
+        self.assertEqual([s['file'] for m in manifest if m['key']=='lingbot-deployment' for s in m['segments']],
+                         ['4/lingbot_真机部署_1.mp4','4/Lingbot_部署_1.mp4'])
 
     def test_no_fake_identity_or_analytics(self):
         html='\n'.join(p.read_text() for p in [ROOT/'index.html',*(ROOT/'projects').glob('*.html')])

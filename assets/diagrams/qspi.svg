@@ -1,42 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="430" viewBox="0 0 1680 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="620" viewBox="0 0 1680 620" role="img" aria-labelledby="title desc">
   <title id="title">qspi 中英文技术路线 / Bilingual technical route</title>
   <desc id="desc">Technical route</desc>
-  <rect width="1680" height="430" fill="white" />
-  <rect x="20.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="170.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="78.0">头部首帧候选</text>
-  <text x="170.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="78.0">Initial head proposals</text>
-  <text x="170.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="126.0">SAM3 分割</text>
-  <text x="170.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="126.0">SAM3 segmentation</text>
-  <path d="M320.0 95 H349.0 M343.0 91 L349.0 95 L343.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
-  <rect x="355.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="505.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="78.0">语义目标选择</text>
-  <text x="505.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="78.0">Semantic target selection</text>
-  <text x="505.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="126.0">Qwen3-VL 候选 ID</text>
-  <text x="505.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="126.0">Qwen3-VL candidate IDs</text>
-  <path d="M655.0 95 H684.0 M678.0 91 L684.0 95 L678.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
-  <rect x="690.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="840.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="78.0">目标与目的地跟踪</text>
-  <text x="840.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="78.0">Target / destination tracking</text>
-  <text x="840.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="126.0">SAM3 前向跟踪</text>
-  <text x="840.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="126.0">SAM3 forward tracking</text>
-  <path d="M990.0 95 H1019.0 M1013.0 91 L1019.0 95 L1013.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
-  <rect x="1025.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="1175.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="78.0">一致的视觉预处理</text>
-  <text x="1175.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="78.0">Matched preprocessing</text>
-  <text x="1175.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="126.0">前景保留、背景 × 0.1</text>
-  <text x="1175.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="126.0">Keep foreground, dim bg</text>
-  <path d="M1325.0 95 H1354.0 M1348.0 91 L1354.0 95 L1348.0 99" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
-  <rect x="1360.0" y="25" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="1510.0" y="58" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="78.0">π0.5 策略执行</text>
-  <text x="1510.0" y="86" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="78.0">π0.5 policy execution</text>
-  <text x="1510.0" y="121" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="126.0">原始腕部 RGB 同时输入</text>
-  <text x="1510.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="126.0">Original wrist RGB input</text>
-  <rect x="1360" y="210" width="300" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
-  <text x="1510.0" y="243" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="263.0">腕部相机原图</text>
-  <text x="1510.0" y="271" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="263.0">Original wrist RGB</text>
-  <text x="1510.0" y="306" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="311.0">保持原始视觉输入</text>
-  <text x="1510.0" y="331" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="311.0">Unmodified wrist view</text>
-  <path d="M1510 210 V171 M1506 177 L1510 171 L1514 177" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
-  <text x="840" y="382" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" fill="#506b83" data-lang="zh-CN">逆向 episode／终态信息仅用于离线教师；部署不使用未来观测。RGB RTC 为独立路线，联合方案待验证。</text>
-  <text x="840" y="413" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" fill="#506b83" data-lang="en">Reverse-episode / terminal-state teachers are offline only. Deployment is causal; RGB RTC is separate and joint integration is future work.</text>
+  <rect width="1680" height="620" fill="white" />
+  <rect x="20.0" y="205.0" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="170.0" y="238.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="258.0">头部首帧候选</text>
+  <text x="170.0" y="266.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="258.0">Initial head proposals</text>
+  <text x="170.0" y="301.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="306.0">SAM3 分割</text>
+  <text x="170.0" y="326.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="306.0">SAM3 segmentation</text>
+  <path d="M320.0 275.0 H349.0 M343.0 271.0 L349.0 275.0 L343.0 279.0" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="355.0" y="205.0" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="505.0" y="238.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="258.0">语义目标选择</text>
+  <text x="505.0" y="266.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="258.0">Semantic target selection</text>
+  <text x="505.0" y="301.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="306.0">Qwen3-VL 候选 ID</text>
+  <text x="505.0" y="326.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="306.0">Qwen3-VL candidate IDs</text>
+  <path d="M655.0 275.0 H684.0 M678.0 271.0 L684.0 275.0 L678.0 279.0" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="690.0" y="205.0" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="840.0" y="238.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="258.0">目标与目的地跟踪</text>
+  <text x="840.0" y="266.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="258.0">Target / destination tracking</text>
+  <text x="840.0" y="301.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="306.0">SAM3 前向跟踪</text>
+  <text x="840.0" y="326.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="306.0">SAM3 forward tracking</text>
+  <path d="M990.0 275.0 H1019.0 M1013.0 271.0 L1019.0 275.0 L1013.0 279.0" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1025.0" y="205.0" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1175.0" y="238.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="258.0">一致的视觉预处理</text>
+  <text x="1175.0" y="266.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="258.0">Matched preprocessing</text>
+  <text x="1175.0" y="301.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="306.0">前景保留、背景 × 0.1</text>
+  <text x="1175.0" y="326.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="306.0">Keep foreground, dim bg</text>
+  <path d="M1325.0 275.0 H1354.0 M1348.0 271.0 L1354.0 275.0 L1348.0 279.0" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <rect x="1360.0" y="205.0" width="300.0" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1510.0" y="238.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="258.0">π0.5 策略执行</text>
+  <text x="1510.0" y="266.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="258.0">π0.5 policy execution</text>
+  <text x="1510.0" y="301.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="306.0">原始腕部 RGB 同时输入</text>
+  <text x="1510.0" y="326.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="306.0">Original wrist RGB input</text>
+  <rect x="1360" y="390.0" width="300" height="140" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1510.0" y="423.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="443.0">腕部相机原图</text>
+  <text x="1510.0" y="451.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#1d70b8" data-lang="en" data-single-y="443.0">Original wrist RGB</text>
+  <text x="1510.0" y="486.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="491.0">保持原始视觉输入</text>
+  <text x="1510.0" y="511.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="491.0">Unmodified wrist view</text>
+  <path d="M1510 390.0 V351.0 M1506 357.0 L1510 351.0 L1514 357.0" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <text x="840" y="562.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" fill="#506b83" data-lang="zh-CN">逆向 episode／终态信息仅用于离线教师；部署不使用未来观测。RGB RTC 为独立路线，联合方案待验证。</text>
+  <text x="840" y="593.0" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" fill="#506b83" data-lang="en">Reverse-episode / terminal-state teachers are offline only. Deployment is causal; RGB RTC is separate and joint integration is future work.</text>
+  <rect x="220" y="20" width="520" height="130" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="480.0" y="52" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="68">终态锚定教师</text>
+  <text x="480.0" y="80" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#1d70b8" data-lang="en" data-single-y="68">Terminal-state anchored teacher</text>
+  <text x="480.0" y="112" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="115">由演示终态确定目标与目的地</text>
+  <text x="480.0" y="137" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="115">Anchor target / destination identity</text>
+  <rect x="800" y="20" width="600" height="130" rx="22" fill="#e5f2ff" stroke="#b7cddd" stroke-width="1.5" />
+  <text x="1100.0" y="52" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" fill="#1d70b8" data-lang="zh-CN" data-single-y="68">逆向 episode 标签</text>
+  <text x="1100.0" y="80" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#1d70b8" data-lang="en" data-single-y="68">Reverse-episode labels</text>
+  <text x="1100.0" y="112" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="400" fill="#387ba8" data-lang="zh-CN" data-single-y="115">沿逆向演示传播身份监督</text>
+  <text x="1100.0" y="137" text-anchor="middle" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="400" fill="#387ba8" data-lang="en" data-single-y="115">Propagate identity backward in episode</text>
+  <path d="M740 85 H794 M788 81 L794 85 L788 89" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <path d="M1100 150 V175 H505 V199 M501 193 L505 199 L509 193" fill="none" stroke="#9aa4ae" stroke-width="1.6" />
+  <text x="1240" y="171" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="15" fill="#506b83" text-anchor="middle" data-lang="zh-CN" data-single-y="186">离线 LoRA 微调</text>
+  <text x="1240" y="193" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="15" fill="#506b83" text-anchor="middle" data-lang="en" data-single-y="186">Offline LoRA fine-tuning</text>
 </svg>

@@ -1,0 +1,271 @@
+[
+  {
+    "key": "teleop-single",
+    "src": "assets/videos/teleop-single.mp4",
+    "poster": "assets/posters/teleop-single.jpg",
+    "duration": 20.467,
+    "width": 1280,
+    "height": 720,
+    "segments": [
+      {
+        "file": "1/单臂遥操.mp4",
+        "start": 0,
+        "duration": 20.467,
+        "source_duration": 20.466667
+      }
+    ],
+    "bytes": 2666546
+  },
+  {
+    "key": "teleop-dual",
+    "src": "assets/videos/teleop-dual.mp4",
+    "poster": "assets/posters/teleop-dual.jpg",
+    "duration": 12.634,
+    "width": 1280,
+    "height": 720,
+    "segments": [
+      {
+        "file": "1/双臂遥操.mp4",
+        "start": 0,
+        "duration": 12.634,
+        "source_duration": 12.633333
+      }
+    ],
+    "bytes": 1591371
+  },
+  {
+    "key": "policy-towel",
+    "src": "assets/videos/policy-towel.mp4",
+    "poster": "assets/posters/policy-towel.jpg",
+    "duration": 234.767,
+    "width": 960,
+    "height": 540,
+    "segments": [
+      {
+        "file": "2/R1ARM叠毛巾.mp4",
+        "start": 0,
+        "duration": 234.767,
+        "source_duration": 234.766667
+      }
+    ],
+    "bytes": 18190282
+  },
+  {
+    "key": "policy-act",
+    "src": "assets/videos/policy-act.mp4",
+    "poster": "assets/posters/policy-act.jpg",
+    "duration": 24.934,
+    "width": 720,
+    "height": 1280,
+    "segments": [
+      {
+        "file": "2/双臂ACTdemo.mp4",
+        "start": 0,
+        "duration": 24.934,
+        "source_duration": 24.933333
+      }
+    ],
+    "bytes": 3650837
+  },
+  {
+    "key": "policy-tea",
+    "src": "assets/videos/policy-tea.mp4",
+    "poster": "assets/posters/policy-tea.jpg",
+    "duration": 142.767,
+    "width": 960,
+    "height": 540,
+    "segments": [
+      {
+        "file": "2/R1ARM倒茶.mp4",
+        "start": 0,
+        "duration": 142.767,
+        "source_duration": 142.766667
+      }
+    ],
+    "bytes": 6396536
+  },
+  {
+    "key": "policy-base-success",
+    "src": "assets/videos/policy-base-success.mp4",
+    "poster": "assets/posters/policy-base-success.jpg",
+    "duration": 155.867,
+    "width": 720,
+    "height": 1280,
+    "segments": [
+      {
+        "file": "2/PI05_base_成功1.mp4",
+        "start": 0,
+        "duration": 98.467,
+        "source_duration": 98.466667
+      },
+      {
+        "file": "2/PI05_base_成功2.mp4",
+        "start": 98.467,
+        "duration": 57.4,
+        "source_duration": 57.4
+      }
+    ],
+    "bytes": 16771624
+  },
+  {
+    "key": "policy-rtc",
+    "src": "assets/videos/policy-rtc.mp4",
+    "poster": "assets/posters/policy-rtc.jpg",
+    "duration": 52.767,
+    "width": 720,
+    "height": 1280,
+    "segments": [
+      {
+        "file": "2/PI05_RTC_1.mp4",
+        "start": 0,
+        "duration": 25.9,
+        "source_duration": 25.9
+      },
+      {
+        "file": "2/PI05_RTC_2.mp4",
+        "start": 25.9,
+        "duration": 26.867,
+        "source_duration": 49.5
+      }
+    ],
+    "bytes": 6278192
+  },
+  {
+    "key": "policy-base-failure",
+    "src": "assets/videos/policy-base-failure.mp4",
+    "poster": "assets/posters/policy-base-failure.jpg",
+    "duration": 150.701,
+    "width": 720,
+    "height": 1280,
+    "segments": [
+      {
+        "file": "2/PI05_base_失败情况1.mp4",
+        "start": 0,
+        "duration": 59.034,
+        "source_duration": 59.033333
+      },
+      {
+        "file": "2/PI05_base_失败情况2.mp4",
+        "start": 59.034,
+        "duration": 91.667,
+        "source_duration": 91.666667
+      }
+    ],
+    "bytes": 16627568
+  },
+  {
+    "key": "policy-rtc-failure",
+    "src": "assets/videos/policy-rtc-failure.mp4",
+    "poster": "assets/posters/policy-rtc-failure.jpg",
+    "duration": 11.267,
+    "width": 720,
+    "height": 1280,
+    "segments": [
+      {
+        "file": "2/PI05_RTC_失败情况1.mp4",
+        "start": 0,
+        "duration": 11.267,
+        "source_duration": 38.233333
+      }
+    ],
+    "bytes": 1315782
+  },
+  {
+    "key": "qspi-method",
+    "src": "assets/videos/qspi-method.mp4",
+    "poster": "assets/posters/qspi-method.jpg",
+    "duration": 113.534,
+    "width": 1920,
+    "height": 1080,
+    "segments": [
+      {
+        "file": "3/QSpi方案.mp4",
+        "start": 0,
+        "duration": 113.534,
+        "source_duration": 113.533333
+      }
+    ],
+    "bytes": 3900464
+  },
+  {
+    "key": "qspi-examples",
+    "src": "assets/videos/qspi-examples.mp4",
+    "poster": "assets/posters/qspi-examples.jpg",
+    "duration": 89.335,
+    "width": 640,
+    "height": 400,
+    "segments": [
+      {
+        "file": "3/QSpi1.mp4",
+        "start": 0,
+        "duration": 18.467,
+        "source_duration": 18.458333
+      },
+      {
+        "file": "3/QSpi2.mp4",
+        "start": 18.467,
+        "duration": 17.634,
+        "source_duration": 17.625
+      },
+      {
+        "file": "3/QSpi3.mp4",
+        "start": 36.101,
+        "duration": 17.8,
+        "source_duration": 17.791667
+      },
+      {
+        "file": "3/QSpi4.mp4",
+        "start": 53.901,
+        "duration": 18.934,
+        "source_duration": 18.916667
+      },
+      {
+        "file": "3/QSpi5.mp4",
+        "start": 72.835,
+        "duration": 16.5,
+        "source_duration": 16.5
+      }
+    ],
+    "bytes": 1862547
+  },
+  {
+    "key": "lingbot-depth",
+    "src": "assets/videos/lingbot-depth.mp4",
+    "poster": "assets/posters/lingbot-depth.jpg",
+    "duration": 18.0,
+    "width": 640,
+    "height": 352,
+    "segments": [
+      {
+        "file": "4/Lingbot方案深度估计初步尝试.mp4",
+        "start": 0,
+        "duration": 18.0,
+        "source_duration": 18.0
+      }
+    ],
+    "bytes": 441668
+  },
+  {
+    "key": "lingbot-deployment",
+    "src": "assets/videos/lingbot-deployment.mp4",
+    "poster": "assets/posters/lingbot-deployment.jpg",
+    "duration": 51.301,
+    "width": 1280,
+    "height": 720,
+    "segments": [
+      {
+        "file": "4/lingbot_真机部署_1.mp4",
+        "start": 0,
+        "duration": 20.434,
+        "source_duration": 20.433333
+      },
+      {
+        "file": "4/Lingbot_部署_1.mp4",
+        "start": 20.434,
+        "duration": 30.867,
+        "source_duration": 30.866667
+      }
+    ],
+    "bytes": 2825097
+  }
+]

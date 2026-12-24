@@ -27,3 +27,7 @@ The résumé reports 24.24 ms P95 from host receipt of XR data to completion of 
 The Profile keeps paired Chinese/English Markdown. The website displays one language at a time through header buttons, remembers the choice locally and switches localized SVG diagrams. Chinese remains readable without JavaScript. Independent refined-depth policy input/supervision, complete simulator migration and RUA remain further experiments.
 
 The working-principles section, diagram legends/captions and homepage collaboration block were removed at the user’s request. The overview ends with emerging research directions such as RUA. Maintenance source and commands are documented in EDITING_GUIDE_ZH.md.
+
+## Supplied footage update (2026-12-24)
+
+The user authorized processing and publishing 21 supplied videos from folders 1–4. They are now presented as 13 ordered project exports and one HyperFrames-rendered background montage. Titles name concrete methods, including terminal-state anchored teachers and reverse-episode labels. LingBot footage includes external robot view and independent depth visualization; QSπ examples use recorded-input inference. Those source boundaries remain visible. The original footages were not modified. See VIDEO_PRODUCTION_ZH.md and production/edit_manifest.json for source/order/timing. All outputs are silent.

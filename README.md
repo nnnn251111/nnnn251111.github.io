@@ -20,13 +20,15 @@ Open http://127.0.0.1:8768/ . Use an HTTP server for the optional media configur
 - `projects/*.html`: technical solutions, evidence and further experiments.
 - `assets/style.css`: responsive light academic design.
 - `assets/diagrams/`: editable SVG routes and PNG versions for GitHub compatibility.
-- `assets/media.json`: video slots; empty until real footage is supplied.
+- `assets/media.json`: hero montage and ordered project-video playlists.
 - `docs/MEDIA.md`: adding videos, posters and captions.
 - `docs/CONTENT_NOTES.md`: content boundaries and reference choices.
 
 Publication commands for Profile and GitHub Pages are in [`docs/PUBLISH.md`](docs/PUBLISH.md). This repository should be named **nnnn251111.github.io**, with Pages serving the root of main. `.nojekyll` prevents unnecessary Jekyll processing.
 
-The confirmed public identity is Niu Tao with email 18896938258@163.com. Other personal details remain omitted. Keep Chinese and English content, header, intro, metadata and Profile README in sync. Video assets are not bundled. New speculative results must stay in the Further experiments sections.
+The confirmed public identity is Niu Tao with email 18896938258@163.com. Other personal details remain omitted. Keep Chinese and English content, header, intro, metadata and Profile README in sync. Supplied footage is bundled as compressed web exports. Editable hero compositions are in `production/hero/`. New speculative results must stay in the Further experiments sections.
+
+视频的剪辑来源、顺序与重导出见 [视频维护说明](docs/VIDEO_PRODUCTION_ZH.md)。
 
 ## Checks
 

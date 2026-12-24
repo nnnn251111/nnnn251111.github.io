@@ -2,3 +2,8 @@ __pycache__/
 .DS_Store
 .env
 *.log
+
+node_modules/
+.hyperframes/
+production/normalized/
+production/hero/renders/

@@ -1,27 +1,168 @@
 {
+  "hero": {
+    "src": "assets/videos/hero-loop.mp4",
+    "poster": "assets/posters/hero.jpg",
+    "chapters": [
+      {
+        "start": 0,
+        "project": "teleoperation"
+      },
+      {
+        "start": 8,
+        "project": "policy-learning"
+      },
+      {
+        "start": 16,
+        "project": "qspi"
+      },
+      {
+        "start": 24,
+        "project": "lingbot"
+      }
+    ]
+  },
   "teleoperation": {
-    "src": "",
-    "poster": "",
-    "caption": "",
-    "captions": ""
+    "clips": [
+      {
+        "src": "assets/videos/teleop-single.mp4",
+        "poster": "assets/posters/teleop-single.jpg",
+        "title": {
+          "zh": "单臂遥操作",
+          "en": "Single-arm teleoperation"
+        }
+      },
+      {
+        "src": "assets/videos/teleop-dual.mp4",
+        "poster": "assets/posters/teleop-dual.jpg",
+        "title": {
+          "zh": "双臂遥操作",
+          "en": "Dual-arm teleoperation"
+        }
+      }
+    ]
   },
   "policy-learning": {
-    "src": "",
-    "poster": "",
-    "caption": "",
-    "captions": ""
+    "clips": [
+      {
+        "src": "assets/videos/policy-towel.mp4",
+        "poster": "assets/posters/policy-towel.jpg",
+        "title": {
+          "zh": "叠毛巾",
+          "en": "Towel folding"
+        }
+      },
+      {
+        "src": "assets/videos/policy-act.mp4",
+        "poster": "assets/posters/policy-act.jpg",
+        "title": {
+          "zh": "双臂 ACT 演示",
+          "en": "Dual-arm ACT demonstration"
+        }
+      },
+      {
+        "src": "assets/videos/policy-tea.mp4",
+        "poster": "assets/posters/policy-tea.jpg",
+        "title": {
+          "zh": "R1Arm 倒茶",
+          "en": "R1Arm tea pouring"
+        }
+      },
+      {
+        "src": "assets/videos/policy-base-success.mp4",
+        "poster": "assets/posters/policy-base-success.jpg",
+        "title": {
+          "zh": "π₀.₅ 基础策略：成功示例 1–2",
+          "en": "π₀.₅ base: success examples 1–2"
+        },
+        "note": {
+          "zh": "两段原始示例顺序拼接，保留原始播放速度。",
+          "en": "Two source examples joined in order at their original playback speed."
+        }
+      },
+      {
+        "src": "assets/videos/policy-rtc.mp4",
+        "poster": "assets/posters/policy-rtc.jpg",
+        "title": {
+          "zh": "π₀.₅ + RTC：示例 1–2",
+          "en": "π₀.₅ + RTC: examples 1–2"
+        }
+      },
+      {
+        "src": "assets/videos/policy-base-failure.mp4",
+        "poster": "assets/posters/policy-base-failure.jpg",
+        "title": {
+          "zh": "π₀.₅ 基础策略：失败情况 1–2",
+          "en": "π₀.₅ base: failure cases 1–2"
+        }
+      },
+      {
+        "src": "assets/videos/policy-rtc-failure.mp4",
+        "poster": "assets/posters/policy-rtc-failure.jpg",
+        "title": {
+          "zh": "π₀.₅ + RTC：失败情况",
+          "en": "π₀.₅ + RTC: failure case"
+        },
+        "note": {
+          "zh": "执行连续性与目标辨识是不同问题：接下来由 QSπ 显式选择并跟踪目标。",
+          "en": "Execution continuity and target identification are separate problems. QSπ next makes target selection and tracking explicit."
+        }
+      }
+    ],
+    "bridge": {
+      "href": "projects/qspi.html",
+      "title": {
+        "zh": "继续查看 QSπ：从失败案例到目标辨识",
+        "en": "Explore QSπ: from failure cases to target identification"
+      }
+    }
   },
   "qspi": {
-    "src": "",
-    "poster": "",
-    "caption": "",
-    "captions": ""
+    "clips": [
+      {
+        "src": "assets/videos/qspi-method.mp4",
+        "poster": "assets/posters/qspi-method.jpg",
+        "title": {
+          "zh": "终态锚定教师与逆向 episode 标签",
+          "en": "Terminal-state anchored teachers & reverse-episode labels"
+        }
+      },
+      {
+        "src": "assets/videos/qspi-examples.mp4",
+        "poster": "assets/posters/qspi-examples.jpg",
+        "title": {
+          "zh": "候选 ID 选择与 SAM3 跟踪：五例合集",
+          "en": "Candidate-ID selection & SAM3 tracking: five examples"
+        },
+        "note": {
+          "zh": "已记录观测上的感知与策略推理可视化；不作为五次真机闭环成功的证明。",
+          "en": "Perception/policy inference visualized on recorded observations; this is not evidence of five successful closed-loop robot trials."
+        }
+      }
+    ]
   },
   "lingbot": {
-    "src": "",
-    "poster": "",
-    "caption": "",
-    "captions": ""
+    "clips": [
+      {
+        "src": "assets/videos/lingbot-depth.mp4",
+        "poster": "assets/posters/lingbot-depth.jpg",
+        "title": {
+          "zh": "MoGe-2 → LingBot-Depth：深度初探",
+          "en": "MoGe-2 → LingBot-Depth: initial depth study"
+        }
+      },
+      {
+        "src": "assets/videos/lingbot-deployment.mp4",
+        "poster": "assets/posters/lingbot-deployment.jpg",
+        "title": {
+          "zh": "真机执行与同步深度展示",
+          "en": "Robot execution & depth visualization"
+        },
+        "note": {
+          "zh": "先展示真机外部视角，再展示 RGB／估计深度。深度用于独立分析，尚未作为新增策略输入。",
+          "en": "External robot view followed by RGB/estimated-depth visualization. Depth remains an independent analysis path, not a new policy input."
+        }
+      }
+    ]
   },
   "simulation": {
     "src": "",
